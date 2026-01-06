@@ -1,0 +1,18 @@
+public class Driver{
+public static void main(String[]args){
+WebDriver driver =new ChromeDriver();
+driver.manage().window().maximize();
+
+driver.get(https://www.facebook.com/);
+driver.close();
+
+
+Interface--------collections(List,Set),WebDriver,WebElement	
+
+
+
+
+return type-------- manage <Options
+---------------------window<window
+--------------------maximize<void
+WebElement method FindElement------return type WebElement
